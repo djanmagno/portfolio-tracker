@@ -1,0 +1,7 @@
+- Follow ImplementationPlan.md strictly; complete one stage before the next.
+- Use ProjectStructure.md when creating files; don’t invent new paths without updating it.
+- Apply UIUX.md for styling and component choices.
+- Before coding a “fix”, check BugTracking.md; append new issues with steps to reproduce.
+- All external calls go through /lib fetchers or /app/api routes; never call third-party APIs directly from React components.
+- Never hardcode secrets; use .env.* only.
+- After each stage, run locally and verify acceptance criteria before committing.
